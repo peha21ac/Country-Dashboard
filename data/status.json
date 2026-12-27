@@ -1,20 +1,20 @@
 {
-  "last_attempt": "2026-12-26T13:23:05Z",
-  "last_successful_refresh": "2026-12-26T13:23:05Z",
+  "last_attempt": "2026-12-27T13:33:14Z",
+  "last_successful_refresh": "2026-12-27T13:33:14Z",
   "series": {
     "bceao_marginal": {
       "error": null,
-      "last_fetch_ok": "2026-12-26T13:23:05Z",
+      "last_fetch_ok": "2026-12-27T13:33:14Z",
       "status": "ok"
     },
     "bceao_min_bid": {
       "error": null,
-      "last_fetch_ok": "2026-12-26T13:23:05Z",
+      "last_fetch_ok": "2026-12-27T13:33:14Z",
       "status": "ok"
     },
     "ci_cpi_idx": {
       "error": null,
-      "last_fetch_ok": "2026-12-20T12:33:06Z",
+      "last_fetch_ok": "2026-12-27T13:33:14Z",
       "status": "ok"
     },
     "ci_debt": {
@@ -34,42 +34,42 @@
     },
     "ci_infl": {
       "error": null,
-      "last_fetch_ok": "2026-12-20T12:33:06Z",
+      "last_fetch_ok": "2026-12-27T13:33:14Z",
       "status": "ok"
     },
     "ci_trade_bal": {
       "error": null,
-      "last_fetch_ok": "2026-12-20T12:33:06Z",
+      "last_fetch_ok": "2026-12-27T13:33:14Z",
       "status": "ok"
     },
     "cocoa_usd": {
       "error": null,
-      "last_fetch_ok": "2026-12-26T13:23:05Z",
+      "last_fetch_ok": "2026-12-27T13:33:14Z",
       "status": "ok"
     },
     "cocoa_xof": {
       "error": null,
-      "last_fetch_ok": "2026-12-26T13:23:05Z",
+      "last_fetch_ok": "2026-12-27T13:33:14Z",
       "status": "ok"
     },
     "eurusd": {
       "error": null,
-      "last_fetch_ok": "2026-12-26T13:23:05Z",
+      "last_fetch_ok": "2026-12-27T13:33:14Z",
       "status": "ok"
     },
     "rer": {
       "error": null,
-      "last_fetch_ok": "2026-12-26T13:23:05Z",
+      "last_fetch_ok": "2026-12-27T13:33:14Z",
       "status": "ok"
     },
     "us_cpi_idx": {
       "error": null,
-      "last_fetch_ok": "2026-12-20T12:33:06Z",
+      "last_fetch_ok": "2026-12-27T13:33:14Z",
       "status": "ok"
     },
     "xof_usd": {
       "error": null,
-      "last_fetch_ok": "2026-12-26T13:23:05Z",
+      "last_fetch_ok": "2026-12-27T13:33:14Z",
       "status": "ok"
     }
   }
