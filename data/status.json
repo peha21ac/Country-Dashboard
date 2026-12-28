@@ -1,15 +1,15 @@
 {
-  "last_attempt": "2026-12-27T13:33:14Z",
-  "last_successful_refresh": "2026-12-27T13:33:14Z",
+  "last_attempt": "2026-12-28T16:53:53Z",
+  "last_successful_refresh": "2026-12-28T16:53:53Z",
   "series": {
     "bceao_marginal": {
       "error": null,
-      "last_fetch_ok": "2026-12-27T13:33:14Z",
+      "last_fetch_ok": "2026-12-28T16:53:53Z",
       "status": "ok"
     },
     "bceao_min_bid": {
       "error": null,
-      "last_fetch_ok": "2026-12-27T13:33:14Z",
+      "last_fetch_ok": "2026-12-28T16:53:53Z",
       "status": "ok"
     },
     "ci_cpi_idx": {
@@ -19,17 +19,17 @@
     },
     "ci_debt": {
       "error": null,
-      "last_fetch_ok": "2026-12-21T15:41:31Z",
+      "last_fetch_ok": "2026-12-28T16:53:53Z",
       "status": "ok"
     },
     "ci_gdp_growth": {
       "error": null,
-      "last_fetch_ok": "2026-12-21T15:41:31Z",
+      "last_fetch_ok": "2026-12-28T16:53:53Z",
       "status": "ok"
     },
     "ci_gov_bal": {
       "error": null,
-      "last_fetch_ok": "2026-12-21T15:41:31Z",
+      "last_fetch_ok": "2026-12-28T16:53:53Z",
       "status": "ok"
     },
     "ci_infl": {
@@ -44,22 +44,22 @@
     },
     "cocoa_usd": {
       "error": null,
-      "last_fetch_ok": "2026-12-27T13:33:14Z",
+      "last_fetch_ok": "2026-12-28T16:53:53Z",
       "status": "ok"
     },
     "cocoa_xof": {
       "error": null,
-      "last_fetch_ok": "2026-12-27T13:33:14Z",
+      "last_fetch_ok": "2026-12-28T16:53:53Z",
       "status": "ok"
     },
     "eurusd": {
       "error": null,
-      "last_fetch_ok": "2026-12-27T13:33:14Z",
+      "last_fetch_ok": "2026-12-28T16:53:53Z",
       "status": "ok"
     },
     "rer": {
       "error": null,
-      "last_fetch_ok": "2026-12-27T13:33:14Z",
+      "last_fetch_ok": "2026-12-28T16:53:53Z",
       "status": "ok"
     },
     "us_cpi_idx": {
@@ -69,7 +69,7 @@
     },
     "xof_usd": {
       "error": null,
-      "last_fetch_ok": "2026-12-27T13:33:14Z",
+      "last_fetch_ok": "2026-12-28T16:53:53Z",
       "status": "ok"
     }
   }
