@@ -1,15 +1,15 @@
 {
-  "last_attempt": "2027-01-01T15:06:24Z",
-  "last_successful_refresh": "2027-01-01T15:06:24Z",
+  "last_attempt": "2027-01-02T13:52:26Z",
+  "last_successful_refresh": "2027-01-02T13:52:26Z",
   "series": {
     "bceao_marginal": {
       "error": null,
-      "last_fetch_ok": "2027-01-01T15:06:24Z",
+      "last_fetch_ok": "2027-01-02T13:52:26Z",
       "status": "ok"
     },
     "bceao_min_bid": {
       "error": null,
-      "last_fetch_ok": "2027-01-01T15:06:24Z",
+      "last_fetch_ok": "2027-01-02T13:52:26Z",
       "status": "ok"
     },
     "ci_cpi_idx": {
@@ -44,22 +44,22 @@
     },
     "cocoa_usd": {
       "error": null,
-      "last_fetch_ok": "2027-01-01T15:06:24Z",
+      "last_fetch_ok": "2027-01-02T13:52:26Z",
       "status": "ok"
     },
     "cocoa_xof": {
       "error": null,
-      "last_fetch_ok": "2027-01-01T15:06:24Z",
+      "last_fetch_ok": "2027-01-02T13:52:26Z",
       "status": "ok"
     },
     "eurusd": {
       "error": null,
-      "last_fetch_ok": "2027-01-01T15:06:24Z",
+      "last_fetch_ok": "2027-01-02T13:52:26Z",
       "status": "ok"
     },
     "rer": {
       "error": null,
-      "last_fetch_ok": "2027-01-01T15:06:24Z",
+      "last_fetch_ok": "2027-01-02T13:52:26Z",
       "status": "ok"
     },
     "us_cpi_idx": {
@@ -69,7 +69,7 @@
     },
     "xof_usd": {
       "error": null,
-      "last_fetch_ok": "2027-01-01T15:06:24Z",
+      "last_fetch_ok": "2027-01-02T13:52:26Z",
       "status": "ok"
     }
   }
